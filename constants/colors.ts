@@ -1,0 +1,55 @@
+export const Colors = {
+  primary: {
+    50: "#faf5ff",
+    100: "#f3e8ff",
+    200: "#e9d5ff",
+    300: "#d8b4fe",
+    400: "#c084fc",
+    500: "#a855f7",
+    600: "#9333ea",
+    700: "#7c3aed",
+    800: "#6d28d9",
+    900: "#5b21b6",
+  },
+  lavender: {
+    50: "#f5f3ff",
+    100: "#ede9fe",
+    200: "#ddd6fe",
+    300: "#c4b5fd",
+  },
+  white: "#ffffff",
+  black: "#000000",
+  gray: {
+    50: "#f9fafb",
+    100: "#f3f4f6",
+    200: "#e5e7eb",
+    300: "#d1d5db",
+    400: "#9ca3af",
+    500: "#6b7280",
+    600: "#4b5563",
+    700: "#374151",
+    800: "#1f2937",
+    900: "#111827",
+  },
+  red: {
+    500: "#ef4444",
+    600: "#dc2626",
+  },
+  green: {
+    500: "#22c55e",
+    600: "#16a34a",
+  },
+  background: "#faf5ff",
+  surface: "#ffffff",
+  border: "#e9d5ff",
+  text: {
+    primary: "#1f2937",
+    secondary: "#6b7280",
+    muted: "#9ca3af",
+    inverse: "#ffffff",
+    purple: "#7c3aed",
+  },
+  emergency: "#ef4444",
+};
+
+export default Colors;
